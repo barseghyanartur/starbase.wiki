@@ -1,8 +1,7 @@
-Documentation
-================
-- PythonHosted http://pythonhosted.org/starbase/
+## Documentation
 - Read the Docs http://starbase.readthedocs.org/en/latest/
 
-TODOs/Roadmap
-================
-https://raw.github.com/barseghyanartur/starbase/master/TODOS.rst
+## Status
+DEPRECATED
+
+It still works though (as of June 2025): https://github.com/barseghyanartur/starbase/discussions/27
